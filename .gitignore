@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+.venv/
+.env/
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project artifacts
+/data/
+/models/
+/plots/
+/results/
+/tardis_downloads/
+
+# Large CSVs generated in root
+/*.csv
+
+# Logs
+*.log
+
+# Jupyter
+*.nbconvert*
+
+# VSCode/Cursor
+.vscode/
+.cursor/
