@@ -2,20 +2,7 @@
 
 This project implements and compares different machine learning models for predicting implied volatility in options markets.
 
-## Project Structure
 
-```
-ML Project/
-├── scripts/
-│   ├── xgboost_model.py       # XGBoost implementation
-│   ├── random_forest_model.py # Random Forest implementation
-│   ├── model_comparison.py    # Model comparison script
-│   ├── processed_train.csv    # Training data (70% split)
-│   └── processed_test.csv     # Test data (30% split)
-├── models/                    # Saved model files
-├── plots/                     # Visualization outputs
-└── results/                   # Comparison metrics
-```
 
 ## Models
 
@@ -23,8 +10,9 @@ The project currently implements two types of models:
 
 1. **XGBoost** - A gradient boosting framework that uses tree-based learning algorithms
 2. **Random Forest** - An ensemble learning method building multiple decision trees
+3. **LSTM** - Recurrent neural network model that is designed to process and predict sequences of data by remembering information over long periods. 
 
-Both models are specialized for ATM (At-The-Money) and non-ATM options, as these options tend to exhibit different behavior patterns.
+Both XGBoost and RF models are specialized for ATM (At-The-Money) and non-ATM options, as these options tend to exhibit different behavior patterns. We analyse the ATM options in depth using LSTM and other models as well.
 
 ## Features
 
